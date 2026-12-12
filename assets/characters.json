@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "cols": 4,
+  "rows": 2,
+  "cellWidth": 384,
+  "cellHeight": 384,
+  "anchor": [
+    192,
+    365
+  ],
+  "heroes": {
+    "layla": {
+      "src": "assets/layla.webp",
+      "width": 1536,
+      "height": 768,
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 384,
+      "cellHeight": 384,
+      "anchor": [
+        192,
+        365
+      ],
+      "facing": "front-three-quarter-right",
+      "frames": [
+        {
+          "index": 0,
+          "name": "idle",
+          "rect": [
+            0,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 1,
+          "name": "leanLeft",
+          "rect": [
+            384,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 2,
+          "name": "leanRight",
+          "rect": [
+            768,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 3,
+          "name": "crouch",
+          "rect": [
+            1152,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 4,
+          "name": "jump",
+          "rect": [
+            0,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 5,
+          "name": "land",
+          "rect": [
+            384,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 6,
+          "name": "switch",
+          "rect": [
+            768,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 7,
+          "name": "collision",
+          "rect": [
+            1152,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        }
+      ],
+      "source": "exec-9d286d1a-bc88-43bf-8144-5b60e284b05d.png",
+      "sourceDimensions": [
+        1774,
+        887
+      ]
+    },
+    "layali": {
+      "src": "assets/layali.webp",
+      "width": 1536,
+      "height": 768,
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 384,
+      "cellHeight": 384,
+      "anchor": [
+        192,
+        365
+      ],
+      "facing": "front-three-quarter-right",
+      "frames": [
+        {
+          "index": 0,
+          "name": "idle",
+          "rect": [
+            0,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 1,
+          "name": "leanLeft",
+          "rect": [
+            384,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 2,
+          "name": "leanRight",
+          "rect": [
+            768,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 3,
+          "name": "crouch",
+          "rect": [
+            1152,
+            0,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 4,
+          "name": "jump",
+          "rect": [
+            0,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 5,
+          "name": "land",
+          "rect": [
+            384,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 6,
+          "name": "switch",
+          "rect": [
+            768,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        },
+        {
+          "index": 7,
+          "name": "collision",
+          "rect": [
+            1152,
+            384,
+            384,
+            384
+          ],
+          "anchor": [
+            192,
+            365
+          ]
+        }
+      ],
+      "source": "exec-6283956b-d34c-43d2-a7d5-9db4c82864eb.png",
+      "sourceDimensions": [
+        1774,
+        887
+      ]
+    }
+  }
+}
